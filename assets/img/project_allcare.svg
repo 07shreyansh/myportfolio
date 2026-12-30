@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f9fd"/>
+      <stop offset="55%" stop-color="#dae9f8"/>
+      <stop offset="100%" stop-color="#a2c4ea"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.93"/>
+      <stop offset="100%" stop-color="#e8f2fc" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6298ce"/>
+      <stop offset="100%" stop-color="#35589b"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8fa3"/>
+      <stop offset="100%" stop-color="#e05672"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#2b4c7e" flood-opacity="0.16"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2b4c7e" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#476cb5" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <!-- Ambient glowing rings -->
+  <circle cx="640" cy="360" r="280" fill="none" stroke="#476cb5" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="10 12"/>
+  <circle cx="640" cy="360" r="210" fill="#ffffff" fill-opacity="0.35"/>
+
+  <!-- Main central heart/hands charity hub card -->
+  <g filter="url(#shadow)" transform="translate(460,150)">
+    <rect width="360" height="360" rx="44" fill="url(#card)" stroke="#ffffff" stroke-width="2.5"/>
+    <!-- Concentric highlight -->
+    <circle cx="180" cy="145" r="88" fill="#e6f1fc"/>
+    <circle cx="180" cy="145" r="64" fill="#d3e6f9"/>
+    <!-- Glowing heart -->
+    <path d="M 180 186 C 180 186 126 150 126 116 C 126 98 140 85 156 85 C 167 85 176 92 180 101 C 184 92 193 85 204 85 C 220 85 234 98 234 116 C 234 150 180 186 180 186 Z" fill="url(#heart)"/>
+    <!-- Stylized cradling hands -->
+    <path d="M 98 192 C 110 218 140 232 172 232 H 188 C 220 232 250 218 262 192" fill="none" stroke="url(#accent)" stroke-width="14" stroke-linecap="round"/>
+    <!-- Progress bars representing tracked donations -->
+    <rect x="46" y="268" width="268" height="16" rx="8" fill="#dce9f7"/>
+    <rect x="46" y="268" width="198" height="16" rx="8" fill="url(#accent)"/>
+    <rect x="46" y="302" width="268" height="12" rx="6" fill="#e6f0fb"/>
+    <rect x="46" y="302" width="146" height="12" rx="6" fill="#77a7d9"/>
+  </g>
+
+  <!-- Left card: Community volunteers -->
+  <g filter="url(#softShadow)" transform="translate(180,220) rotate(-5)">
+    <rect width="220" height="170" rx="26" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="72" cy="70" r="22" fill="#476cb5"/>
+    <circle cx="114" cy="62" r="24" fill="#6298ce"/>
+    <circle cx="156" cy="72" r="20" fill="#89b5e0"/>
+    <path d="M 46 122 C 46 102 98 102 98 122" fill="#476cb5"/>
+    <path d="M 84 126 C 84 96 144 96 144 126" fill="#6298ce"/>
+    <path d="M 134 122 C 134 104 178 104 178 122" fill="#89b5e0"/>
+    <rect x="42" y="138" width="136" height="10" rx="5" fill="#bfd3ea"/>
+  </g>
+
+  <!-- Right card: Globe / field work pins -->
+  <g filter="url(#softShadow)" transform="translate(880,190) rotate(5)">
+    <rect width="210" height="186" rx="26" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="105" cy="86" r="50" fill="none" stroke="#476cb5" stroke-width="4"/>
+    <ellipse cx="105" cy="86" rx="24" ry="50" fill="none" stroke="#6298ce" stroke-width="3"/>
+    <line x1="55" y1="86" x2="155" y2="86" stroke="#6298ce" stroke-width="3"/>
+    <line x1="65" y1="62" x2="145" y2="62" stroke="#99bce0" stroke-width="2.5"/>
+    <line x1="65" y1="110" x2="145" y2="110" stroke="#99bce0" stroke-width="2.5"/>
+    <circle cx="140" cy="56" r="10" fill="#ef6b82"/>
+    <circle cx="76" cy="112" r="8" fill="#476cb5"/>
+    <rect x="48" y="152" width="114" height="10" rx="5" fill="#bfd3ea"/>
+  </g>
+
+  <!-- Bottom right verified donation badge -->
+  <g filter="url(#softShadow)" transform="translate(870,445)">
+    <rect width="190" height="72" rx="36" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="38" cy="36" r="20" fill="url(#accent)"/>
+    <path d="M 29 36 L 35 42 L 47 30" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="72" y="24" width="90" height="10" rx="5" fill="#476cb5"/>
+    <rect x="72" y="42" width="64" height="8" rx="4" fill="#9ab5d8"/>
+  </g>
+
+  <!-- Bottom left connecting nodes -->
+  <g filter="url(#softShadow)" transform="translate(260,455)">
+    <rect width="150" height="72" rx="36" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="42" cy="36" r="12" fill="#6298ce"/>
+    <circle cx="78" cy="36" r="12" fill="#476cb5"/>
+    <circle cx="114" cy="36" r="12" fill="#ef6b82"/>
+  </g>
+</svg>

@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shriyansh Lohiya — Software Engineer at Qualcomm (Core BSP). Embedded Systems, Boot Chain, Python Automation, AI Agentic Workflows & Full-Stack Backend.">
     <!--========== UNICONS ==========-->
     <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
 
@@ -16,20 +17,20 @@
 
     <!--========== MAIN CSS ==========-->
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="icon" href="assets\img\favicon.png">
-    <title>Shriyansh</title>
+    <link rel="icon" href="assets/img/favicon.png">
+    <title>Shriyansh Lohiya — Software Engineer</title>
 </head>
 
 <body>
     <!--========== SIDEBAR ==========-->
     <div class="nav__toggle" id="nav__toggle">
-        <i class='bx bx-hive'></i>
+        <i class='bx bx-menu'></i>
     </div>
 
-    <aside class="sidebar " id="sidebar">
+    <aside class="sidebar" id="sidebar">
         <nav class="nav">
             <div class="nav__logo">
-                <a href="index.html" class="nav__logo-text">S</a>
+                <a href="#home" class="nav__logo-text">S</a>
             </div>
 
             <div class="nav__menu">
@@ -41,37 +42,37 @@
                         <li class="nav__item">
                             <a href="#about" class="nav_link">About</a>
                         </li>
-
+                        <li class="nav__item">
+                            <a href="#experience" class="nav_link">Experience</a>
+                        </li>
                         <li class="nav__item">
                             <a href="#education" class="nav_link">Education</a>
                         </li>
-
                         <li class="nav__item">
                             <a href="#skills" class="nav_link">Skills</a>
                         </li>
-
                         <li class="nav__item">
-                            <a href="#work" class="nav_link">Work</a>
+                            <a href="#work" class="nav_link">Projects</a>
                         </li>
-
-
                         <li class="nav__item">
                             <a href="#contact" class="nav_link">Contact</a>
                         </li>
-
                     </ul>
                 </div>
             </div>
 
             <div class="nav__close" id="nav__close">
-                <i class='bx bx-menu'></i>
+                <i class='bx bx-x'></i>
             </div>
 
             <div class="btn__share">
-                <box-icon name='share-alt' rotate='180' color="Black"></box-icon>
+                <a href="https://github.com/07shreyansh" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class='bx bxl-github' style="font-size: 1.5rem; color: black;"></i>
+                </a>
             </div>
         </nav>
     </aside>
+
     <!--========== MAIN ==========-->
     <main class="main">
         <!--===== Home =====-->
@@ -80,122 +81,243 @@
                 <div class="home__social">
                     <span class="home__social-follow"></span>
                     <div class="home__social-links">
-                        <a href="https://www.instagram.com/shreyansh.lohiya/" target="blank" class="home__social-link">
-                            <i class='bx bxl-instagram-alt info__icons '></i> </a>
-                        <a href="https://www.linkedin.com/in/shreyansh-lohiya-644201223/" target="blank"
-                            class="home__social-link">
+                        <a href="https://www.instagram.com/shreyansh.lohiya/" target="_blank" rel="noopener noreferrer" class="home__social-link" aria-label="Instagram">
+                            <i class='bx bxl-instagram-alt info__icons'></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shreyansh-lohiya-644201223/" target="_blank" rel="noopener noreferrer" class="home__social-link" aria-label="LinkedIn">
                             <i class='bx bxl-linkedin info__icons'></i>
                         </a>
-                        <a href="https://github.com/07shreyansh" target="blank" class="home__social-link">
-                            <i class='bx bxl-github info__icons'></i> </a>
+                        <a href="https://github.com/07shreyansh" target="_blank" rel="noopener noreferrer" class="home__social-link" aria-label="GitHub">
+                            <i class='bx bxl-github info__icons'></i>
+                        </a>
                     </div>
                 </div>
-                <img class="home__img" src="assets\img\PriyanshTitle.png" alt="home__img">
+
+                <img class="home__img" src="assets/img/PriyanshTitle.png" alt="Shriyansh Lohiya">
+
                 <div class="home__data">
                     <h1 class="home__title">Hi, I'm Shriyansh</h1>
-                    <h3 class="home__subtitle">B.Tech student at IIIT Allahabad</h3>
-                    <p class="home__discription">My Porfolio is a representation of all that I have learnt and accomplished as a science and Engineering Student.</p>
-                    <a href="https://drive.google.com/file/d/1StIOAII94U3sMeU_8fb4bfWIlFdklSoR/view?usp=drive_link"
-                        class="button" style="background-color: #d3e5f5;"><i
-                            class='bx bxs-user-circle button__icon'></i>
-                        My Resume
-                    </a>
+                    <h3 class="home__subtitle">Software Engineer at Qualcomm &bull; Core BSP</h3>
+                    <p class="home__discription">
+                        Embedded Systems, Boot Chain &amp; Python Automation Engineer building AI agentic workflows for hardware/software debugging, with strong backend &amp; full-stack experience.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="https://drive.google.com/drive/folders/1FccEjbNf_xjcAntE-fnyRbZNDmqkwO38?usp=sharing"
+                            data-resume-link
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="button home__resume-btn">
+                            <i class='bx bxs-file-pdf button__icon'></i>
+                            My Resume
+                        </a>
+                        <a href="#experience" class="button button--outline">
+                            <i class='bx bx-briefcase button__icon'></i>
+                            Experience
+                        </a>
+                    </div>
                 </div>
+
                 <div class="my__info">
                     <div class="info__items">
-                        <i class='bx bxs-message-square-dots info__icons'></i>
-
+                        <i class='bx bx-map info__icons'></i>
                         <div>
-                            <h3 class="info__title">Contact no. :
-                                <span class="info__subtitle">+917979405950</span>
+                            <h3 class="info__title">Location:
+                                <span class="info__subtitle">Hyderabad, India</span>
                             </h3>
                         </div>
                     </div>
 
                     <div class="info__items">
-                        <i class='bx bxl-telegram info__icons'></i>
-
+                        <i class='bx bxs-phone info__icons'></i>
                         <div>
-                            <h3 class="info__title">Telegram :
-                                <span class="info__subtitle">+917979405950</span>
+                            <h3 class="info__title">Phone:
+                                <span class="info__subtitle">+91 7976405950</span>
                             </h3>
                         </div>
                     </div>
 
                     <div class="info__items">
                         <i class='bx bx-envelope info__icons'></i>
-
                         <div>
-                            <h3 class="info__title">Mail :
+                            <h3 class="info__title">Mail:
                                 <span class="info__subtitle">shriyanshlohiya2002@gmail.com</span>
                             </h3>
                         </div>
                     </div>
-
-
                 </div>
             </div>
         </section>
+
         <!--===== About =====-->
         <section class="about section" id="about">
             <h2 data-heading="My Intro" class="section__title">About Me</h2>
 
             <div class="about__container container grid">
-                <img src="assets\img\1.png" alt="" class="about__img">
+                <img src="assets/img/1.png" alt="Shriyansh Lohiya" class="about__img">
                 <div class="about__data">
-                    <h3 class="about__heading">I am shriyansh Lohiya, I am from Jaipur(Raj.).</h3>
-                    <p class="about__description">Currently, I am pursuing B.Tech in ECE, I am exploring different
-                        domains
-                        like WebD, DSA, OpenCV, UI/UX etc.
-
-
+                    <h3 class="about__heading">I'm Shriyansh Lohiya</h3>
+                    <p class="about__tagline">Software Engineer &bull; Hyderabad, India (from Jaipur, Rajasthan)</p>
+                    <p class="about__description">
+                        B.Tech. graduate in Electronics &amp; Communication Engineering from IIIT Allahabad (CGPA: 8.51). Currently working in Qualcomm's Core BSP team, building embedded software, Python automation, and AI agents for hardware/software workflows, alongside backend experience in REST APIs and databases. I isolate root causes across hardware, firmware, and OS layers, have cut manual effort by 40% through automation, and have mentored 10+ engineers.
                     </p>
-                    <h2 class="coding">Coding Profiles</h2>
 
-                    <div class="about__info grid">
-
-                        <div class="about__box">
-                            <i class='bx bx-code-block '></i>
-                            <a href="https://leetcode.com/u/07ShreyanshLohiya/">
-                                <h3 class="about__title">LeetCode</h3>
-                            </a>
-                            <span class="about__subtitle">07ShreyanshLohiya</span>
+                    <div class="about__stats grid">
+                        <div class="stat__card">
+                            <span class="stat__number">40%</span>
+                            <span class="stat__label">Manual Effort Cut</span>
                         </div>
-
-                        <div class="about__box">
-                            <i class='bx bx-code-block'></i>
-                            <a href="https://www.codechef.com/users/shriyansh_07">
-                                <h3 class="about__title">CodeChef</h3>
-                            </a>
-                            <span class="about__subtitle ">shiryansh_07</span>
+                        <div class="stat__card">
+                            <span class="stat__number">17</span>
+                            <span class="stat__label">Core Modules Extended</span>
                         </div>
-
-                        <div class="about__box ">
-                            <i class='bx bx-code-block'></i>
-                            <a href="https://www.interviewbit.com/profile/shriyansh-lohiya/">
-                                <h3 class="about__title">InterviewBit</h3>
-                            </a>
-                            <span class="about__subtitle">Shriyansh lohiya</span>
-                        </div>
-
-                        <div class="about__box ">
-                            <i class='bx bx-code-block'></i>
-                            <a href="https://codeforces.com/profile/shriyanshlohiya2002">
-                                <h3 class="about__title">CodeForces</h3>
-                            </a>
-                            <span class="about__subtitle">shriyanshlohiya2002</span>
+                        <div class="stat__card">
+                            <span class="stat__number">10+</span>
+                            <span class="stat__label">Engineers Mentored</span>
                         </div>
                     </div>
 
-                    <a href="#contact" class="button"><i class='bx bxs-contact button__icon'></i>
-                        Contact</a>
-                </div>
+                    <h2 class="coding">Coding Profiles</h2>
 
+                    <div class="about__info grid">
+                        <a href="https://leetcode.com/u/07ShreyanshLohiya/" target="_blank" rel="noopener noreferrer" class="about__box about__box-link">
+                            <i class='bx bx-code-block about__box-icon'></i>
+                            <h3 class="about__title">LeetCode</h3>
+                            <span class="about__subtitle">07ShreyanshLohiya</span>
+                        </a>
+
+                        <a href="https://www.codechef.com/users/shriyansh_07" target="_blank" rel="noopener noreferrer" class="about__box about__box-link">
+                            <i class='bx bx-code-block about__box-icon'></i>
+                            <h3 class="about__title">CodeChef</h3>
+                            <span class="about__subtitle">shriyansh_07</span>
+                        </a>
+
+                        <a href="https://www.interviewbit.com/profile/shriyansh-lohiya/" target="_blank" rel="noopener noreferrer" class="about__box about__box-link">
+                            <i class='bx bx-code-block about__box-icon'></i>
+                            <h3 class="about__title">InterviewBit</h3>
+                            <span class="about__subtitle">Shriyansh Lohiya</span>
+                        </a>
+
+                        <a href="https://codeforces.com/profile/shriyanshlohiya2002" target="_blank" rel="noopener noreferrer" class="about__box about__box-link">
+                            <i class='bx bx-code-block about__box-icon'></i>
+                            <h3 class="about__title">CodeForces</h3>
+                            <span class="about__subtitle">shriyanshlohiya2002</span>
+                        </a>
+                    </div>
+
+                    <div class="about__actions">
+                        <a href="#contact" class="button"><i class='bx bxs-contact button__icon'></i>Contact Me</a>
+                        <a href="https://drive.google.com/drive/folders/1FccEjbNf_xjcAntE-fnyRbZNDmqkwO38?usp=sharing"
+                            data-resume-link
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="button button--light">
+                            <i class='bx bx-download button__icon'></i>Latest Resume
+                        </a>
+                    </div>
+                </div>
             </div>
         </section>
+
+        <!--===== Experience =====-->
+        <section class="experience section" id="experience">
+            <h2 data-heading="My Journey" class="section__title">Work Experience</h2>
+
+            <div class="experience__container container">
+                <!-- Qualcomm Full-Time -->
+                <article class="exp__card">
+                    <div class="exp__header">
+                        <div>
+                            <div class="exp__company-row">
+                                <h3 class="exp__company">Qualcomm</h3>
+                                <span class="exp__badge">Full-Time</span>
+                            </div>
+                            <h4 class="exp__role">Associate Software Engineer &mdash; Core BSP (Boot Chain)</h4>
+                        </div>
+                        <div class="exp__meta">
+                            <span><i class='bx bx-calendar'></i> Jun 2025 &ndash; Present</span>
+                            <span><i class='bx bx-map'></i> Hyderabad, India</span>
+                        </div>
+                    </div>
+
+                    <p class="exp__summary">Member of the team responsible for the full boot chain of the chip.</p>
+
+                    <div class="exp__columns">
+                        <div class="exp__group">
+                            <h5 class="exp__group-title"><i class='bx bx-chip'></i> Embedded Software, Boot Chain &amp; Debugging</h5>
+                            <ul class="exp__list">
+                                <li>Extended core loader logic across <strong>17 modules</strong> without regressions, shipping through a <strong>9-gate release pipeline</strong> (code review, static/banned-API checks, integration validation).</li>
+                                <li>Root-caused complex failures, including a memory-alignment regression (binary bisection), a race condition (state-register decoding), and a customer-facing data-parsing defect, coordinating fixes across <strong>10+ engineers and 4 teams</strong>.</li>
+                                <li>Built a cross-compilation toolchain (C libraries, Makefiles, linker scripts) and XML-driven artifact deployment, removing Linux build-host dependencies.</li>
+                                <li>Delivered end-to-end validation across <strong>12+ platform configurations</strong> and mentored <strong>10+ engineers</strong> on debugging and system architecture.</li>
+                            </ul>
+                        </div>
+
+                        <div class="exp__group">
+                            <h5 class="exp__group-title"><i class='bx bx-bot'></i> AI Agents &amp; Workflow Automation</h5>
+                            <ul class="exp__list">
+                                <li>Built a <strong>boot-up (BU) agent</strong> that cut manual effort by <strong>40%</strong> by automating flashing, log analysis, and boot-up sanity, pointing engineers directly to errors.</li>
+                                <li>Developed a <strong>Change Request (CR) agent</strong> that creates, raises, and promotes CRs and mainlines changes.</li>
+                                <li>Authored an end-to-end <strong>EUD debugging agent skill</strong> for Trace32, including expected errors, enabling the agent to debug and fix them autonomously.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="exp__tags">
+                        <span class="tech__tag">Embedded C/C++</span>
+                        <span class="tech__tag">Boot Chain</span>
+                        <span class="tech__tag">BSP</span>
+                        <span class="tech__tag">Trace32</span>
+                        <span class="tech__tag">EUD</span>
+                        <span class="tech__tag">Python</span>
+                        <span class="tech__tag">AI Agents</span>
+                        <span class="tech__tag">Makefiles</span>
+                        <span class="tech__tag">Perforce</span>
+                    </div>
+                </article>
+
+                <!-- Qualcomm Intern -->
+                <article class="exp__card">
+                    <div class="exp__header">
+                        <div>
+                            <div class="exp__company-row">
+                                <h3 class="exp__company">Qualcomm</h3>
+                                <span class="exp__badge exp__badge--intern">Internship</span>
+                            </div>
+                            <h4 class="exp__role">Interim Engineering Intern &mdash; Test Automation &amp; CI/CD</h4>
+                        </div>
+                        <div class="exp__meta">
+                            <span><i class='bx bx-calendar'></i> Jan 2025 &ndash; May 2025</span>
+                            <span><i class='bx bx-map'></i> Hyderabad, India</span>
+                        </div>
+                    </div>
+
+                    <p class="exp__summary">Sole Developer and Owner of the automated boot-chain test framework.</p>
+
+                    <div class="exp__group">
+                        <ul class="exp__list">
+                            <li>Solely designed and built an end-to-end <strong>Python test framework</strong> and its test cases using the <strong>LLDB Python API</strong>, validating execution flow, memory/register integrity, and breakpoint behavior in place of manual checks.</li>
+                            <li>Architected an integration harness connecting <strong>Telnet, Trace32, USB debug, and binary download</strong> interfaces for unattended load and validation runs.</li>
+                            <li>Integrated test suites into <strong>Jenkins CI/CD</strong> for scheduled headless regressions across distributed servers and lab hardware.</li>
+                            <li>Fixed a CI scheduler trigger that had silently run zero times in 6 months by resolving two failing jobs (permissions, scheduler dependencies) and documenting safeguards.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp__tags">
+                        <span class="tech__tag">Python</span>
+                        <span class="tech__tag">LLDB Python API</span>
+                        <span class="tech__tag">Trace32</span>
+                        <span class="tech__tag">Telnet</span>
+                        <span class="tech__tag">USB Debug</span>
+                        <span class="tech__tag">Jenkins CI/CD</span>
+                        <span class="tech__tag">Regression Testing</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <!--===== Qualification =====-->
         <section class="qulification section" id="education">
-            <h2 data-heading="My Studies" class="section__title">Qualification</h2>
+            <h2 data-heading="My Studies &amp; Milestones" class="section__title">Education &amp; Achievements</h2>
             <div class="qulification__container container grid">
 
                 <div class="Education">
@@ -205,494 +327,538 @@
                     <div class="timeline">
                         <div class="timeline__item">
                             <div class="circle__dot"></div>
-                            <h3 class="timeline__title">Indian Institute of information Technology, Allahabad (UP)
-                            </h3>
-                            <p class="timeline__text">B.Tech in Electronics & Communication Engineering</p>
-                            <span class="timeline__data"><i class='bx bx-calendar'></i>
-                                2021 - Present</span>
+                            <h3 class="timeline__title">Indian Institute of Information Technology, Allahabad (UP)</h3>
+                            <p class="timeline__text">
+                                B.Tech. in Electronics &amp; Communication Engineering &bull; <strong>CGPA: 8.51</strong>
+                                <span class="graduated__badge">Graduated</span>
+                            </p>
+                            <span class="timeline__data"><i class='bx bx-calendar'></i> Dec 2021 &ndash; Jun 2025 &nbsp;&bull;&nbsp; Prayagraj, India</span>
                         </div>
 
                         <div class="timeline__item">
                             <div class="circle__dot"></div>
                             <h3 class="timeline__title">Shri Gyan Jyoti Senior Sec. School, Jaipur (Rajasthan)</h3>
-                            <p class="timeline__text">Intermediate - 92%</p>
-                            <span class="timeline__data"><i class='bx bx-calendar'></i> 2019 - 2020</span>
+                            <p class="timeline__text">Intermediate (Class XII) &mdash; 92%</p>
+                            <span class="timeline__data"><i class='bx bx-calendar'></i> 2019 &ndash; 2020</span>
                         </div>
 
                         <div class="timeline__item">
                             <div class="circle__dot"></div>
                             <h3 class="timeline__title">Kidz Campus Public School</h3>
-                            <p class="timeline__text">Matriculation - 92%</p>
-                            <span class="timeline__data"><i class='bx bx-calendar'></i>
-                                2017 - 2018</span>
+                            <p class="timeline__text">Matriculation (Class X) &mdash; 92%</p>
+                            <span class="timeline__data"><i class='bx bx-calendar'></i> 2017 &ndash; 2018</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="experience">
+                <div class="achievements">
                     <h3 class="qualification__title">
                         <i class='bx bx-medal'></i> Achievements
                     </h3>
                     <div class="timeline">
                         <div class="timeline__item">
                             <div class="circle__dot"></div>
-                            <h3 class="timeline__title">Attained selection in Smart India Hackathon(SIH)
-                            </h3>
-                            <p class="timeline__text"> A nationwide Hackathon.
-
+                            <h3 class="timeline__title">Competitive Programming</h3>
+                            <p class="timeline__text">
+                                Global Rank <strong>69</strong> in CodeChef Starters 125 (also Rank 432 &amp; 508 in Starters 84 &amp; 57).
+                                Rank <strong>1048</strong> in LeetCode Biweekly 109 and Rank <strong>1626</strong> in Codeforces Round 891.
                             </p>
-                            <span class="timeline__data"><i class='bx bx-calendar'></i>
-                                Dec - 2021</span>
+                            <span class="timeline__data"><i class='bx bx-calendar'></i> 2021 &ndash; Present</span>
                         </div>
 
                         <div class="timeline__item">
                             <div class="circle__dot"></div>
-                            <h3 class="timeline__title">Ranking on various coding platforms</h3>
-                            <p class="timeline__text">Achieved a global rank of 69, 432, and 508 in CodeChef Starters
-                                125, 84, and 57 respectively.
-                                Achieved a global rank of 1626 in Codeforces Round 891 and 1048 in LeetCode Biweekly
-                                Contest 109.
-
-
-                            </p>
-                            <span class="timeline__data"><i class='bx bx-calendar'></i>
-                                2021 - present</span>
+                            <h3 class="timeline__title">Smart India Hackathon (SIH)</h3>
+                            <p class="timeline__text">Attained selection in the nationwide Smart India Hackathon.</p>
+                            <span class="timeline__data"><i class='bx bx-calendar'></i> Dec 2021</span>
                         </div>
 
                         <div class="timeline__item">
                             <div class="circle__dot"></div>
-                            <h3 class="timeline__title">Selection in JEE Mains
-                            </h3>
-                            <p class="timeline__text">Secured a AIR of 9348 in JEE Mains 2021.
-
-                            </p>
-                            <span class="timeline__data"><i class='bx bx-calendar'></i>
-                                2020 - 2021</span>
+                            <h3 class="timeline__title">JEE Mains 2020</h3>
+                            <p class="timeline__text">Secured All India Rank <strong>9358</strong> in JEE Mains 2020.</p>
+                            <span class="timeline__data"><i class='bx bx-calendar'></i> 2020</span>
                         </div>
 
                         <div class="timeline__item">
                             <div class="circle__dot"></div>
                             <h3 class="timeline__title">Hindusthan Scout and Guide Entrance Camp</h3>
-                            <p class="timeline__text">Cleared
-
-
-
-                            </p>
-                            <span class="timeline__data"><i class='bx bx-calendar'></i>
-                                2016</span>
+                            <p class="timeline__text">Cleared the entrance camp.</p>
+                            <span class="timeline__data"><i class='bx bx-calendar'></i> 2016</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
+
         <!--===== Skills =====-->
         <section class="skills section" id="skills">
-            <h2 data-heading="My Abilities" class="section__title">My Experience</h2>
+            <h2 data-heading="My Abilities" class="section__title">Technical Skills</h2>
 
-
-            <div class="skills__container container  grid">
-
+            <div class="skills__container container grid">
                 <div class="skill__tabs">
-                    <div class="skills__header skills__active" data-target="#frontend">
-                        <a class="sub_subtitle" href=""> <i class='bx bx-code-curly skills__icon'></i></a>
+                    <div class="skills__header skills__active" data-target="#embedded">
+                        <i class='bx bx-chip skills__icon'></i>
                         <div>
-                            <h1 class="skills__title">Competitive Programming</h1>
-                            <span class="skill__subtitle">Intermediate</span>
-
+                            <h3 class="skills__title">Embedded &amp; Debugging</h3>
+                            <span class="skills__subtitle">Core BSP &amp; Boot Chain</span>
                         </div>
-
+                        <i class='bx bx-chevron-down skills__arrow'></i>
                     </div>
 
-                    <div class="skills__header">
-                        <a class="sub_subtitle" href="">
-                            <i class='bx bxl-javascript skills__icon'></i></a>
+                    <div class="skills__header" data-target="#languages">
+                        <i class='bx bx-code-curly skills__icon'></i>
                         <div>
-                            <h1 class="skills__title">Full Stack Development</h1>
-                            <span class="skill__subtitle">Intermediate</span>
-
+                            <h3 class="skills__title">Languages</h3>
+                            <span class="skills__subtitle">Systems &amp; Scripting</span>
                         </div>
-
+                        <i class='bx bx-chevron-down skills__arrow'></i>
                     </div>
 
-                    <div class="skills__header">
-                        <a class="sub_subtitle" href=""><i class='bx bx-code-alt skills__icon'></i></a>
+                    <div class="skills__header" data-target="#backend">
+                        <i class='bx bx-server skills__icon'></i>
                         <div>
-                            <h1 class="skills__title">Frontend Development</h1>
-                            <span class="skill__subtitle">Advanced</span>
-
+                            <h3 class="skills__title">Backend &amp; Full-Stack</h3>
+                            <span class="skills__subtitle">APIs &amp; Databases</span>
                         </div>
-
+                        <i class='bx bx-chevron-down skills__arrow'></i>
                     </div>
 
-                    <div class="skills__header">
-                        <a class="sub_subtitle" href=""><i class='bx bxl-sketch skills__icon'></i></a>
+                    <div class="skills__header" data-target="#ai-automation">
+                        <i class='bx bx-bot skills__icon'></i>
                         <div>
-                            <h1 class="skills__title">UI/UX Designing</h1>
-                            <span class="skill__subtitle">Intermediate</span>
-
+                            <h3 class="skills__title">AI &amp; Automation</h3>
+                            <span class="skills__subtitle">Agents &amp; CI/CD</span>
                         </div>
-
+                        <i class='bx bx-chevron-down skills__arrow'></i>
                     </div>
 
-                    <div class="skills__header">
-                        <i class='bx bxs-data skills__icon'></i>
+                    <div class="skills__header" data-target="#tools">
+                        <i class='bx bx-wrench skills__icon'></i>
                         <div>
-                            <h1 class="skills__title ">DBMS</h1>
-                            <span class="skill__subtitle">Intermediate</span>
-
+                            <h3 class="skills__title">Tools &amp; Fundamentals</h3>
+                            <span class="skills__subtitle">DevOps &amp; CS Core</span>
                         </div>
+                        <i class='bx bx-chevron-down skills__arrow'></i>
                     </div>
-
-
                 </div>
 
                 <div class="skills__content">
-                    <div class="skill__group">
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">C/C++</h3>
-                                <span class="skills__number">90%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 90%;"></span>
-                            </div>
+                    <div class="skill__group skills__active" data-content id="embedded">
+                        <h3 class="skills__group-heading">Embedded &amp; Debugging</h3>
+                        <div class="skills__chips">
+                            <span class="skill__chip">Boot Chain</span>
+                            <span class="skill__chip">BSP</span>
+                            <span class="skill__chip">Firmware Debugging</span>
+                            <span class="skill__chip">Trace32</span>
+                            <span class="skill__chip">EUD (Embedded USB Debug)</span>
+                            <span class="skill__chip">LLDB Python API</span>
+                            <span class="skill__chip">Cross-Compilation</span>
+                            <span class="skill__chip">Linker Scripts</span>
                         </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">HTML</h3>
-                                <span class="skills__number">70%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 70%;"></span>
-                            </div>
-                        </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">CSS</h3>
-                                <span class="skills__number">70%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 70%;"></span>
-                            </div>
-                        </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">JavaScript</h3>
-                                <span class="skills__number">50%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 50%;"></span>
-                            </div>
-                        </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">React JS</h3>
-                                <span class="skills__number">70%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 70%;"></span>
-                            </div>
-                        </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">mongoDB</h3>
-                                <span class="skills__number">70%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 70%;"></span>
-                            </div>
-                        </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">Express.js</h3>
-                                <span class="skills__number">60%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 60%;"></span>
-                            </div>
-                        </div>
-
                     </div>
 
-                    <div class="skill__group">
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">Python</h3>
-                                <span class="skills__number">50%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 50%;"></span>
-                            </div>
+                    <div class="skill__group" data-content id="languages">
+                        <h3 class="skills__group-heading">Programming Languages</h3>
+                        <div class="skills__chips">
+                            <span class="skill__chip">Python</span>
+                            <span class="skill__chip">C</span>
+                            <span class="skill__chip">C++</span>
+                            <span class="skill__chip">Embedded C/C++</span>
+                            <span class="skill__chip">SQL</span>
+                            <span class="skill__chip">JavaScript</span>
+                            <span class="skill__chip">MATLAB</span>
+                            <span class="skill__chip">HTML5 / CSS3</span>
                         </div>
-
-
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">Ardunio UNO</h3>
-                                <span class="skills__number">50%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 50%;"></span>
-                            </div>
-                        </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">Open CV</h3>
-                                <span class="skills__number">50%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 50%;"></span>
-                            </div>
-                        </div>
-
-                        <div class="skills__data">
-                            <div class="skills__titles">
-                                <h3 class="skills__name">Figma</h3>
-                                <span class="skills__number">70%</span>
-                            </div>
-
-                            <div class="skills__bar">
-                                <span class="skills__precentage" style="width: 70%;"></span>
-                            </div>
-                        </div>
-
-
-
                     </div>
 
+                    <div class="skill__group" data-content id="backend">
+                        <h3 class="skills__group-heading">Backend, Frontend &amp; Databases</h3>
+                        <div class="skills__chips">
+                            <span class="skill__chip">FastAPI</span>
+                            <span class="skill__chip">REST APIs</span>
+                            <span class="skill__chip">Node.js</span>
+                            <span class="skill__chip">Express.js</span>
+                            <span class="skill__chip">React.js</span>
+                            <span class="skill__chip">MySQL</span>
+                            <span class="skill__chip">MongoDB</span>
+                            <span class="skill__chip">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skill__group" data-content id="ai-automation">
+                        <h3 class="skills__group-heading">AI Agents &amp; Automation</h3>
+                        <div class="skills__chips">
+                            <span class="skill__chip">MCP (Model Context Protocol)</span>
+                            <span class="skill__chip">LLM Orchestration</span>
+                            <span class="skill__chip">AI Agents</span>
+                            <span class="skill__chip">Agent Skills</span>
+                            <span class="skill__chip">Agentic Workflows</span>
+                            <span class="skill__chip">Test Automation</span>
+                            <span class="skill__chip">Regression Testing</span>
+                            <span class="skill__chip">CI/CD</span>
+                            <span class="skill__chip">Computer Vision (OpenCV)</span>
+                            <span class="skill__chip">ONNX Inference</span>
+                        </div>
+                    </div>
+
+                    <div class="skill__group" data-content id="tools">
+                        <h3 class="skills__group-heading">Tools &amp; CS Fundamentals</h3>
+                        <div class="skills__chips">
+                            <span class="skill__chip">Jenkins</span>
+                            <span class="skill__chip">Git / GitLab</span>
+                            <span class="skill__chip">Perforce</span>
+                            <span class="skill__chip">Makefiles</span>
+                            <span class="skill__chip">Postman</span>
+                            <span class="skill__chip">Docker</span>
+                            <span class="skill__chip">Linux / Windows</span>
+                            <span class="skill__chip">Figma</span>
+                            <span class="skill__chip">DSA &amp; OOD</span>
+                            <span class="skill__chip">Operating Systems</span>
+                            <span class="skill__chip">Computer Networks</span>
+                            <span class="skill__chip">System Design</span>
+                            <span class="skill__chip">Agile</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        <!--===== Work =====-->
-        <section class="work section " id="work">
-            <h2 data-heading="My Projects" class="section__title">Recent Works</h2>
+
+        <!--===== Work / Projects =====-->
+        <section class="work section" id="work">
+            <h2 data-heading="My Projects" class="section__title">Projects</h2>
 
             <div class="work__filters">
                 <span class="work__item active__work" data-filter="all">All</span>
                 <span class="work__item" data-filter=".web">Web</span>
+                <span class="work__item" data-filter=".pyt">Python &amp; AI</span>
+                <span class="work__item" data-filter=".eng">Engineering</span>
                 <span class="work__item" data-filter=".uix">UI/UX</span>
-                <span class="work__item" data-filter=".pyt">Python</span>
             </div>
 
-            <div class="work__container contaier grid">
+            <div class="work__container container grid">
+                <!-- Qualcomm 1. Autonomous Debugging & CR Agent (Private / No Link) -->
                 <div class="work__card mix pyt">
-                    <img src="assets\img\Screenshot 2024-04-26 102543.png" alt="Pyt" class="work__img">
-                    <h3 class="work__title">Tetris</h3>
-                    <span class="Work__button">Demo
+                    <div class="work__img-wrap">
+                        <img src="assets/img/project_qualcomm_cr_agent.jpg" alt="Qualcomm Autonomous Debugging &amp; CR Agent" class="work__img">
+                        <span class="work__badge">Qualcomm &bull; Internal</span>
+                    </div>
+                    <h3 class="work__title">Autonomous Debugging &amp; CR Agent</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Autonomous Firmware Debugging &amp; CR Agent (Qualcomm)</h3>
+                        <p class="details__discription">Agentic AI &amp; MCP-based autonomous firmware debugging and Change Request (CR) generation prototype built at Qualcomm. Connects an LLM reasoning engine via standardized MCP servers (Device, Serial, Log Analysis, Code Analysis, Code Flow, Documentation/Memory Maps/Block Diagrams, Perforce, Build, Flashing, and Orbit CR) to detect connected hardware, capture boot logs, perform multi-source root-cause analysis, modify source code in an isolated Perforce workspace, compile, flash, validate iteratively (up to 10 attempts), and prepare Orbit CRs for human review and mainline promotion. Evaluated low-level Trace32/EUD/JTAG debugging and established a human-intervention boundary after identifying hardware-side power failures.</p>
+                        <ul class="details__info">
+                            <li>Organization - <span>Qualcomm (Core BSP Team)</span></li>
+                            <li>Created - <span>2025 &ndash; 2026</span></li>
+                            <li>Technologies - <span>LLM Orchestration, MCP (Model Context Protocol), Python, Perforce, Serial Logs, Memory Maps, Block Diagrams, Orbit CR</span></li>
+                            <li>Role - <span>Agentic AI &amp; Embedded Systems Engineering</span></li>
+                            <li>Repository - <span>Internal Qualcomm Project (Private &mdash; no public link)</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Qualcomm 2. BU (Bring-Up) Agent (Private / No Link) -->
+                <div class="work__card mix pyt">
+                    <div class="work__img-wrap">
+                        <img src="assets/img/project_qualcomm_bu_agent.jpg" alt="Qualcomm Autonomous Firmware Bring-Up Agent" class="work__img">
+                        <span class="work__badge">Qualcomm &bull; Internal</span>
+                    </div>
+                    <h3 class="work__title">Autonomous Firmware Bring-Up (BU) Agent</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Agentic AI &amp; MCP Firmware Bring-Up Agent (Qualcomm)</h3>
+                        <p class="details__discription">Agentic AI &amp; MCP-based firmware bring-up automation architecture designed to orchestrate end-to-end platform bring-up. Integrates Firmware Download, Code Builder, Flashing, Log Analysis, and Validation MCP tools while tracking structured validation state across build, flash, boot, memory, power, driver, peripheral, subsystem, and functional checks. Runs an iterative diagnose &rarr; fix &rarr; rebuild &rarr; reflash &rarr; revalidate loop and declares bring-up complete only when explicit evidence-based criteria pass with zero blocking failures.</p>
+                        <ul class="details__info">
+                            <li>Organization - <span>Qualcomm (Core BSP Team)</span></li>
+                            <li>Created - <span>2025 &ndash; 2026</span></li>
+                            <li>Technologies - <span>Agentic AI, MCP (Model Context Protocol), Python, Embedded Systems, Build &amp; Flash Automation, Log Analysis, Validation Frameworks</span></li>
+                            <li>Role - <span>Architecture &amp; Workflow Automation</span></li>
+                            <li>Repository - <span>Internal Qualcomm Project (Private &mdash; no public link)</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 0. FrameOrder (Private Repo — Featured) -->
+                <div class="work__card mix pyt">
+                    <div class="work__img-wrap">
+                        <img src="assets/img/project_frameorder.jpg" alt="FrameOrder — Offline Video Frame Reordering Engine" class="work__img">
+                        <span class="work__badge">Featured &bull; Private</span>
+                    </div>
+                    <h3 class="work__title">FrameOrder</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">FrameOrder &mdash; Offline Video Frame Reordering Engine</h3>
+                        <p class="details__discription">Reconstructs chronological timelines from shuffled PNG video frames completely offline, on CPU, inside Docker (no GPU or network). Fuses 7 visual clues (Farneb&auml;ck optical flow, offline ResNet18 ONNX via OpenCV DNN, SSIM, CIE Lab color continuity, luminance, ORB+RANSAC, and BGR histogram) with adaptive fallback weighting, beam search (width=16), motion momentum, and 2-opt polish. Achieved <strong>0.9939</strong> mean |Kendall's &tau;| on unseen holdout clips (80% exact chains) and <strong>1.0000</strong> on continuous full-video tests; runs offline in 0.514s with 66/67 unit tests passing.</p>
+                        <ul class="details__info">
+                            <li>Created - <span>2026</span></li>
+                            <li>Technologies - <span>Python, OpenCV (DNN &amp; Optical Flow), ResNet18 ONNX, NumPy, scikit-image, SciPy, Pillow, Docker, pytest</span></li>
+                            <li>Role - <span>Computer Vision &amp; Systems Engineering</span></li>
+                            <li>Highlights - <span>0.9939 |&tau;| Holdout &bull; 46.7 MB Offline ONNX &bull; CPU-only Docker</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/FrameOrder" target="_blank" rel="noopener noreferrer">GitHub (Private Repo)</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 1. Multi-Tenant Workflow & Task Automation Platform -->
+                <div class="work__card mix web">
+                    <img src="assets/img/project_workflow.jpg" alt="Multi-Tenant Workflow &amp; Task Automation Platform" class="work__img">
+                    <h3 class="work__title">Workflow &amp; Task Automation Platform</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Multi-Tenant Workflow &amp; Task Automation Platform</h3>
+                        <p class="details__discription">Architected a multi-tenant MERN platform supporting 50+ teams and 400+ users with JWT authentication and role-based access control (Owner/Admin/Employee). Automated task state transitions and workflows, reducing manual coordination effort by 40% across Agile sprints.</p>
+                        <ul class="details__info">
+                            <li>Created - <span>Dec 2023 &ndash; Jun 2024</span></li>
+                            <li>Technologies - <span>Node.js, Express.js, React.js, MongoDB, JWT, Tailwind CSS, AntD</span></li>
+                            <li>Role - <span>Full-Stack Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/Project-Management" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. FastAPI Backend & Auth Service -->
+                <div class="work__card mix pyt">
+                    <img src="assets/img/project_fastapi.jpg" alt="FastAPI Backend &amp; Auth Service" class="work__img">
+                    <h3 class="work__title">FastAPI Backend &amp; Auth Service</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">FastAPI Backend &amp; Auth Service</h3>
+                        <p class="details__discription">RESTful API backend built with FastAPI exploring database modeling, CRUD endpoints, Pydantic schema validation, SQLAlchemy ORM with MySQL, and secure authentication using Argon2 password hashing and JWT tokens.</p>
+                        <ul class="details__info">
+                            <li>Created - <span>April 2026</span></li>
+                            <li>Technologies - <span>Python, FastAPI, SQLAlchemy, PyMySQL, Pydantic, JWT, Argon2</span></li>
+                            <li>Role - <span>Backend Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/fastapi_learnings" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 3. Control System Optimization using PSO -->
+                <div class="work__card mix eng">
+                    <img src="assets/img/project_pso.jpg" alt="Control System Optimization using PSO" class="work__img">
+                    <h3 class="work__title">Control System Optimization (PSO)</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Control System Optimization using PSO</h3>
+                        <p class="details__discription">MATLAB and Simulink simulation model implementing Particle Swarm Optimization (PSO) to tune controller parameters and achieve a constant, optimal output response by minimizing overshoot, settling time, and steady-state error.</p>
+                        <ul class="details__info">
+                            <li>Created - <span>May &ndash; Oct 2024</span></li>
+                            <li>Technologies - <span>MATLAB, Simulink, C, Particle Swarm Optimization</span></li>
+                            <li>Role - <span>Algorithm &amp; Simulation Engineering</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/System-Optimastion-using-PSO-particle-swarm-optimazation-" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 4. BlueSky Estate Hub -->
+                <div class="work__card mix web">
+                    <img src="assets/img/project_bluesky.jpg" alt="BlueSky Estate Hub" class="work__img">
+                    <h3 class="work__title">BlueSky Estate Hub</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Real Estate Marketplace Web App</h3>
+                        <p class="details__discription">Full-stack real estate platform for buying, selling, and renting properties, featuring Google OAuth via Firebase, listing CRUD operations, user profile management, and responsive Tailwind CSS design.</p>
+                        <ul class="details__info">
+                            <li>Created - <span>May &ndash; Jun 2024</span></li>
+                            <li>Technologies - <span>MongoDB, Express.js, React.js, Node.js, Firebase, Tailwind CSS</span></li>
+                            <li>Role - <span>MERN Stack Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/BlueSky-Estate-Hub" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
+                            <li>Live Demo - <span><a href="https://bluesky-estate-hub.onrender.com/" target="_blank" rel="noopener noreferrer">bluesky-estate-hub.onrender.com</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 5. Tetris SelfPlay -->
+                <div class="work__card mix pyt">
+                    <img src="assets/img/project_tetris.jpg" alt="Tetris SelfPlay" class="work__img">
+                    <h3 class="work__title">Tetris SelfPlay</h3>
+                    <span class="Work__button">Details
                         <i class='bx bx-chevron-right work__button-icon'></i>
                     </span>
                     <div class="portfolio__item-details">
                         <h3 class="details__title">Tetris SelfPlay</h3>
-                        <p class="details__discription">A self playing tetris game.
-                            User can either play themselves or can watch the bot play.
-                            The game is devloped in python and uses the pygame module.</p>
+                        <p class="details__discription">A self-playing Tetris game built in Python with Pygame. Users can either play manually or watch the autonomous bot play and maximize its score.</p>
                         <ul class="details__info">
                             <li>Created - <span>April 2024</span></li>
-                            <li>Technologies - <span>Python Numpy pyGame </span></li>
-                            <li>Role - <span>Programming and Algo. Development</span></li>
-                            <li>View - <span><a href="https://github.com/07shreyansh/Tetris-selfplay">Tetris</a></span>
-                            </li>
+                            <li>Technologies - <span>Python, NumPy, Pygame</span></li>
+                            <li>Role - <span>Programming &amp; Algorithm Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/Tetris-selfplay" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
                         </ul>
                     </div>
                 </div>
 
+                <!-- 6. Box Office Master -->
                 <div class="work__card mix web">
-                    <img src="assets\img\port_final.png" alt="Website" class="work__img">
-                    <h3 class="work__title">Portfolio</h3>
-                    <span class="Work__button">Demo
+                    <img src="assets/img/project_boxoffice.jpg" alt="Box Office Master" class="work__img">
+                    <h3 class="work__title">Box Office Master</h3>
+                    <span class="Work__button">Details
                         <i class='bx bx-chevron-right work__button-icon'></i>
                     </span>
                     <div class="portfolio__item-details">
-                        <h3 class="details__title">Web Design</h3>
-                        <p class="details__discription">Its my resume and hold every info you need to know.</p>
+                        <h3 class="details__title">Box Office Master</h3>
+                        <p class="details__discription">Responsive React web application powered by the TVMaze API allowing users to search movies, TV shows, and actors, save favorites, and inspect rich show details.</p>
                         <ul class="details__info">
-                            <li>Created - <span>April 2022</span></li>
-                            <li>Technologies - <span>Html CSS JavaScript </span></li>
-                            <li>Role - <span>Complete Frontend Development</span></li>
-                            <li>Repo - <span><a href="https://github.com/07shreyansh/myportfolio">GitHub</a></span>
-                            </li>
-                            <li>View - <span><a href="#home">Portfolio</a></span></li>
+                            <li>Created - <span>Jul 2023 &ndash; Jun 2024</span></li>
+                            <li>Technologies - <span>React.js, JavaScript, TVMaze API, CSS</span></li>
+                            <li>Role - <span>Frontend Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/box-office-master" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
                         </ul>
                     </div>
                 </div>
 
+                <!-- 7. Azad Parinde -->
                 <div class="work__card mix web">
-                    <img src="assets\img\WhatsApp Image 2024-06-07 at 3.09.42 AM.jpeg" alt="Website" class="work__img">
-                    <h3 class="work__title">Project Management</h3>
-                    <span class="Work__button">Demo
+                    <img src="assets/img/project_azadparinde.svg" alt="Azad Parinde Blog" class="work__img">
+                    <h3 class="work__title">Azad Parinde</h3>
+                    <span class="Work__button">Details
                         <i class='bx bx-chevron-right work__button-icon'></i>
                     </span>
                     <div class="portfolio__item-details">
-                        <h3 class="details__title">Work Management Web App</h3>
-                        <p class="details__discription">Developed a web application for managing projects, aimed at
-                            improving productivity & collaboration within teams.</p>
+                        <h3 class="details__title">Full-Stack Blog Platform</h3>
+                        <p class="details__discription">Full-stack blogging web app supporting post creation, editing, and deletion with JWT user authentication, verification, and a RESTful API architecture.</p>
+                        <ul class="details__info">
+                            <li>Created - <span>May &ndash; Aug 2024</span></li>
+                            <li>Technologies - <span>React.js, Node.js, Express.js, MongoDB, JWT</span></li>
+                            <li>Role - <span>MERN Stack Development</span></li>
+                            <li>Backend Repo - <span><a href="https://github.com/07shreyansh/AZADPARINDE" target="_blank" rel="noopener noreferrer">AZADPARINDE</a></span></li>
+                            <li>Frontend Repo - <span><a href="https://github.com/07shreyansh/AZADPARINDE_frontend" target="_blank" rel="noopener noreferrer">AZADPARINDE_frontend</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 8. My Home -->
+                <div class="work__card mix web">
+                    <img src="assets/img/project_myhome.jpg" alt="My Home Property Website" class="work__img">
+                    <h3 class="work__title">My Home</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Property Dealership Web App</h3>
+                        <p class="details__discription">Modern property dealership frontend built with React, Vite, and Tailwind CSS for browsing residential listings with a clean responsive layout.</p>
                         <ul class="details__info">
                             <li>Created - <span>May 2024</span></li>
-                            <li>Technologies - <span> Html CSS JS MongoDB React.js NodeJS Extpress.js TailwindCss Antd
-                                </span></li>
-                            <li>Role - <span>MERN Full Stack Development</span></li>
-                            <li>Repository - <span><a
-                                        href="https://github.com/07shreyansh/Project-Management">GitHub</a></span>
-                            </li>
-                            <!-- <li>View - <span><a href="https://work-management-web-app-3.onrender.com">Here</a></span> -->
-                            </li>
+                            <li>Technologies - <span>React.js, Vite, Tailwind CSS, JavaScript</span></li>
+                            <li>Role - <span>Frontend Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/My-Home" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
                         </ul>
                     </div>
                 </div>
 
+                <!-- 9. All Care Org -->
                 <div class="work__card mix web">
-                    <img src="assets\img\WhatsApp Image 2024-06-07 at 3.09.42 AM (1).jpeg" alt="Website"
-                        class="work__img">
-                    <h3 class="work__title">BlueSkyEstate Hub</h3>
-                    <span class="Work__button">Demo
-                        <i class='bx bx-chevron-right work__button-icon'></i>
-                    </span>
-                    <div class="portfolio__item-details">
-                        <h3 class="details__title">A user-friendly Real Estate website</h3>
-                        <p class="details__discription">A website for buying, selling, and renting properties.</p>
-                        <ul class="details__info">
-                            <li>Created - <span>June 2024</span></li>
-                            <li>Technologies - <span> HTML CSS JS NodeJS React.js Express.js MongoDB FireBase
-                                    TailwindCss </span></li>
-                            <li>Role - <span>A MERN Stack Development</span></li>
-                            <li>Repository - <span><a
-                                        href="https://github.com/07shreyansh/BlueSky-Estate-Hub.git">GitHub</a></span>
-                            </li>
-                            <li>View - <span><a href="https://bluesky-estate-hub.onrender.com/">here</a></span></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="work__card mix web">
-                    <img src="assets\img\AllCareOrg.png" alt="Website" class="work__img">
+                    <img src="assets/img/project_allcare.svg" alt="All Care Org" class="work__img">
                     <h3 class="work__title">All Care Org</h3>
-                    <span class="Work__button">Demo
+                    <span class="Work__button">Details
                         <i class='bx bx-chevron-right work__button-icon'></i>
                     </span>
                     <div class="portfolio__item-details">
-                        <h3 class="details__title">A user-friendly Charity website</h3>
-                        <p class="details__discription">A Web Application made for donation,charity and
-                            volunteering.This app allows a person either to be a volunteer and work on field or donate
-                            money in different areas.</p>
+                        <h3 class="details__title">Charity &amp; Volunteering Platform</h3>
+                        <p class="details__discription">Built during Hackout (by Headout &amp; GeekHaven), enabling users to donate across causes or register as field volunteers while tracking contributions in a database.</p>
                         <ul class="details__info">
                             <li>Created - <span>June 2022</span></li>
-                            <li>Technologies - <span> HTML CSS JS NodeJS Express.js MongoDB
-                                </span></li>
-                            <li>Role - <span>A Full Stack Development</span></li>
-                            <li>Repository - <span><a href="https://github.com/07shreyansh/AllCareOrg">GitHub</a></span>
-                            </li>
-                            <!-- <li>View - <span><a href="https://bluesky-estate-hub.onrender.com/">here</a></span></li> -->
+                            <li>Technologies - <span>HTML, CSS, JavaScript, Node.js, Express.js, MongoDB</span></li>
+                            <li>Role - <span>Full-Stack Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/AllCareOrg" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
                         </ul>
                     </div>
                 </div>
 
+                <!-- 10. Hack The Town -->
                 <div class="work__card mix web">
-                    <img src="assets\img\AzadParinde.png" alt="Website" class="work__img">
-                    <h3 class="work__title">Azad Parinde</h3>
-                    <span class="Work__button">Demo
+                    <img src="assets/img/project_hackthetown.jpg" alt="Hack The Town" class="work__img">
+                    <h3 class="work__title">Hack The Town</h3>
+                    <span class="Work__button">Details
                         <i class='bx bx-chevron-right work__button-icon'></i>
                     </span>
                     <div class="portfolio__item-details">
-                        <h3 class="details__title">A user-friendly Blog website</h3>
-                        <p class="details__discription">This project is a full-stack blog website that allows users to
-                            create, edit, and delete posts. The project features user authentication and verification
-                        </p>
+                        <h3 class="details__title">Indian Universities Information Hub</h3>
+                        <p class="details__discription">Collaborative web platform aggregating courses and university information across engineering, medicine, law, science, management, agriculture, and more.</p>
                         <ul class="details__info">
-                            <li>Created - <span>June 2022</span></li>
-                            <li>Technologies - <span> HTML CSS JS NodeJS Express.js MongoDB React.js
-                                </span></li>
-                            <li>Role - <span>A MERN Stack Development</span></li>
-                            <li>Repository - <span><a
-                                        href="https://github.com/07shreyansh/AZADPARINDE">GitHub</a></span></li>
-                            <!-- <li>View - <span><a href="https://bluesky-estate-hub.onrender.com/">here</a></span></li> -->
+                            <li>Created - <span>2022</span></li>
+                            <li>Technologies - <span>HTML, CSS, JavaScript</span></li>
+                            <li>Role - <span>Team Web Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/HACK-THE-TOWN" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
                         </ul>
                     </div>
                 </div>
 
+                <!-- 11. Shoe Stoners -->
                 <div class="work__card mix uix">
-                    <img src="assets\img\shoestoners.png " alt="Traffic" class="work__img">
+                    <img src="assets/img/project_shoestoners.jpg" alt="Shoe Stoners" class="work__img">
                     <h3 class="work__title">Shoe Stoners</h3>
-                    <span class="Work__button">Demo
+                    <span class="Work__button">Details
                         <i class='bx bx-chevron-right work__button-icon'></i>
                     </span>
                     <div class="portfolio__item-details">
-                        <h3 class="details__title">Shoe Stoners</h3>
-                        <p class="details__discription">This website is for the sneaker heads who loves high end limited
-                            edition sneakers. With polygon, metamask and opensea to interlink with WEB 3.0 using polygon
-                            ID for zero knowledge identity, metamask for crypto-payment system and opensea to provide
-                            NFT to authenticate ownership of your sneakers.</p>
+                        <h3 class="details__title">Shoe Stoners (Web3 Sneaker UI/UX)</h3>
+                        <p class="details__discription">Concept design for limited-edition sneaker collectors integrating Polygon ID for zero-knowledge identity, MetaMask for crypto payments, and OpenSea NFTs for ownership authentication.</p>
                         <ul class="details__info">
-                            <li class="Work__ls">Created - <span>2023</span></li>
-                            <li class="Work__ls">Technologies - <span>Figma Sketch Photoshop</span>
-                            </li>
-                            <li class="Work__ls">Role - <span>Designing and User Interface</span></li>
-                            <li>Repository - <span><a
-                                        href="https://figma.com/design/oBzVx3TBNKwovYf6bFDCd6/sneakers?node-id=76-3690&t=xjnLNoyDzvDGlIhc-0">Figma</a></span>
-                            </li>
-                            <li class="Work__ls">View - <span><a
-                                        href="https://www.figma.com/proto/oBzVx3TBNKwovYf6bFDCd6/sneakers?node-id=76-3409&t=2VHlmESxb3Hvm9ip-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=602%3A645">Shoe
-                                        Stoners</a></span></li>
+                            <li>Created - <span>2023</span></li>
+                            <li>Technologies - <span>Figma, Sketch, Photoshop</span></li>
+                            <li>Role - <span>UI/UX Design</span></li>
+                            <li>Design - <span><a href="https://figma.com/design/oBzVx3TBNKwovYf6bFDCd6/sneakers?node-id=76-3690&t=xjnLNoyDzvDGlIhc-0" target="_blank" rel="noopener noreferrer">Figma File</a></span></li>
+                            <li>Prototype - <span><a href="https://www.figma.com/proto/oBzVx3TBNKwovYf6bFDCd6/sneakers?node-id=76-3409&t=2VHlmESxb3Hvm9ip-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=602%3A645" target="_blank" rel="noopener noreferrer">View Prototype</a></span></li>
                         </ul>
                     </div>
                 </div>
-            </div>
 
-            <div class="work__container contaier grid">
-
-
+                <!-- 12. Personal Portfolio -->
+                <div class="work__card mix web">
+                    <img src="assets/img/project_portfolio.jpg" alt="Personal Portfolio" class="work__img">
+                    <h3 class="work__title">Personal Portfolio</h3>
+                    <span class="Work__button">Details
+                        <i class='bx bx-chevron-right work__button-icon'></i>
+                    </span>
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Personal Portfolio Website</h3>
+                        <p class="details__discription">Responsive portfolio showcasing my Qualcomm experience, education, technical skills, coding profiles, dynamic resume link, and full project catalog.</p>
+                        <ul class="details__info">
+                            <li>Updated - <span>2026</span></li>
+                            <li>Technologies - <span>HTML5, CSS3, JavaScript, MixItUp, GitHub Pages</span></li>
+                            <li>Role - <span>Frontend Design &amp; Development</span></li>
+                            <li>Repository - <span><a href="https://github.com/07shreyansh/myportfolio" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
+                            <li>View - <span><a href="#home">Home</a></span></li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </section>
+
         <!-- Portfolio Popup -->
         <div class="portfolio__popup">
             <div class="porfolio__popup-inner">
                 <div class="portfolio__popup-content grid">
-                    <span class="portfolio__popup-close">
-                        <i class='bx bx-left-arrow-alt'></i>
+                    <span class="portfolio__popup-close" role="button" aria-label="Close popup">
+                        <i class='bx bx-x'></i>
                     </span>
                     <div class="pp__thumbnail">
-                        <img src="assets\img\AllCareOrg.png" alt="image" class="portfolio__popup-img">
+                        <img src="assets/img/AllCareOrg.png" alt="Project preview" class="portfolio__popup-img">
                     </div>
                     <div class="portfolio__popup-info">
                         <div class="portfolio__popup-subtitle">
-                            Featured - <span>Design</span>
+                            Featured - <span>Project</span>
                         </div>
-                        <div class="portfolio__popup-body">
-                            <h3 class="details__title">All Care Org</h3>
-                            <p class="details__discription">A Web Application made for donation,charity and
-                                volunteering.This app allows a person either to be a volunteer and work on field or donate
-                                money in different areas.</p>
-                            <ul class="details__info">
-                                <li>Created - <span>June 2022</span></li>
-                                <li>Technologies - <span>HTML CSS JavaScript NodeJS ExpressJS MongoDB</span></li>
-                                <li>Role - <span>Programming and Algo. Development</span></li>
-                                <li>View - <span><a
-                                            href="https://github.com/07shreyansh/AllCareOrg"> AllCareOrg</a></span></li>
-                            </ul>
-                        </div>
+                        <div class="portfolio__popup-body"></div>
                     </div>
                 </div>
             </div>
         </div>
-
 
         <!--===== Contact =====-->
         <section class="contact section" id="contact">
@@ -702,111 +868,100 @@
                     <div class="contact__info">
                         <div class="contact__card">
                             <i class='bx bx-envelope contact__card-icon'></i>
-                            <h3 class="contact__card-title">Mail
-                                <span class="contact__card-data">shriyanshlohiya2002@gmail.com</span>
-                                <span class="contact__button">
-                                    <a class="contact-link" href="mailto:shiyanshlohiya2002@gmail.com"> Write me</a><i
-                                        class='bx bx-chevron-right contact-link'></i>
-                                </span>
+                            <h3 class="contact__card-title">Mail</h3>
+                            <span class="contact__card-data">shriyanshlohiya2002@gmail.com</span>
+                            <span class="contact__button">
+                                <a class="contact-link" href="mailto:shriyanshlohiya2002@gmail.com">Write me</a>
+                                <i class='bx bx-chevron-right contact-link'></i>
+                            </span>
                         </div>
 
                         <div class="contact__card">
                             <i class='bx bxs-message-rounded-dots contact__card-icon'></i>
-                            <h3 class="contact__card-title">Whatsapp
-                                <span class="contact__card-data" id="number">+91 7976405950</span>
-                                <span class="contact__button contact-link" onclick="copyContent()">
-                                    Text me <i class='bx bx-chevron-right contact-link'></i>
-                                </span>
+                            <h3 class="contact__card-title">Phone / WhatsApp</h3>
+                            <span class="contact__card-data" id="number">+91 7976405950</span>
+                            <span class="contact__button contact-link" onclick="copyContent()" id="copy-feedback">
+                                Copy number <i class='bx bx-chevron-right contact-link'></i>
+                            </span>
                         </div>
 
                         <div class="contact__card">
-                            <i class='bx bxl-instagram contact__card-icon'></i>
-                            <h3 class="contact__card-title">Instagram
-                                <span class="contact__card-data">shriyanshlohiya</span>
-                                <span class="contact__button">
-                                    <a class="contact-link" href="https://www.instagram.com/shreyansh.lohiya/">Know
-                                        Me</a>
-                                    <i class="bx bx-chevron-right contact-link"></i>
-                                </span>
+                            <i class='bx bxl-linkedin contact__card-icon'></i>
+                            <h3 class="contact__card-title">LinkedIn</h3>
+                            <span class="contact__card-data">shreyansh-lohiya</span>
+                            <span class="contact__button">
+                                <a class="contact-link" href="https://www.linkedin.com/in/shreyansh-lohiya-644201223/" target="_blank" rel="noopener noreferrer">Connect</a>
+                                <i class='bx bx-chevron-right contact-link'></i>
+                            </span>
                         </div>
                     </div>
-
                 </div>
 
                 <div class="contact__content">
                     <form method="POST" class="contact__form" name="google-sheet">
                         <div class="input__container">
-                            <input type="text" name="Name" id="name" class="input">
+                            <input type="text" name="Name" id="name" class="input" required>
                             <label for="name">Name</label>
-                            <span>Username</span>
+                            <span>Name</span>
                         </div>
                         <div class="input__container">
-                            <input type="email" name="Email" id="email" class="input">
+                            <input type="email" name="Email" id="email" class="input" required>
                             <label for="email">Email</label>
                             <span>Email</span>
                         </div>
                         <div class="input__container">
                             <input type="tel" name="Number" id="phone" class="input">
-                            <label for="phone">PhoneNo.</label>
-                            <span>PhoneNo.</span>
+                            <label for="phone">Phone No.</label>
+                            <span>Phone No.</span>
                         </div>
                         <div class="input__container textarea">
-                            <textarea name="Message" id="message" class="input"></textarea>
+                            <textarea name="Message" id="message" class="input" required></textarea>
                             <label for="message">Message</label>
                             <span>Message</span>
                         </div>
-                        <button type="submit" class="button" name="submit"><i
-                                class='bx bxl-telegram button__icon'></i>Send
-                            Message</button>
+                        <button type="submit" class="button" name="submit">
+                            <i class='bx bxl-telegram button__icon'></i>Send Message
+                        </button>
                     </form>
                 </div>
             </div>
         </section>
-        <!--===== FOOTER =====-->
 
+        <!--===== FOOTER =====-->
         <footer class="footer">
             <div class="footer__bg">
                 <div class="footer__container container grid">
                     <div>
-                        <h1 style="color:white; " class="footer__title">Thank You</h1>
+                        <h1 style="color:white;" class="footer__title">Thank You</h1>
                         <span class="footer__subtitle" style="color: whitesmoke;">for visiting....</span>
-
                     </div>
 
                     <ul class="footer__links">
-                        <li>
-                            <a href="#skills" class="footer__link">Skills</a>
-                        </li>
-                        <li>
-                            <a href="#work" class="footer__link">Projects</a>
-                        </li>
-                        <li>
-                            <a href="#contact" class="footer__link">Contact</a>
-                        </li>
+                        <li><a href="#experience" class="footer__link">Experience</a></li>
+                        <li><a href="#skills" class="footer__link">Skills</a></li>
+                        <li><a href="#work" class="footer__link">Projects</a></li>
+                        <li><a href="#contact" class="footer__link">Contact</a></li>
                     </ul>
 
                     <div class="footer__socials">
-                        <a href="https://www.instagram.com/shreyansh.lohiya/" target="blank" class="footer__social">
+                        <a href="https://www.instagram.com/shreyansh.lohiya/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Instagram">
                             <i class='bx bxl-instagram-alt info__icons2'></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/shreyansh-lohiya-644201223/" target="blank"
-                            class="footer__social">
+                        <a href="https://www.linkedin.com/in/shreyansh-lohiya-644201223/" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="LinkedIn">
                             <i class='bx bxl-linkedin info__icons2'></i>
                         </a>
-                        <a href="https://github.com/07shreyansh" target="blank" class="footer__social">
+                        <a href="https://github.com/07shreyansh" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="GitHub">
                             <i class='bx bxl-github info__icons2'></i>
                         </a>
                     </div>
                 </div>
 
-                <p class="footer__copy">© 2023 Shriyansh Lohiya</p>
+                <p class="footer__copy">&copy; 2026 Shriyansh Lohiya</p>
             </div>
         </footer>
-
     </main>
 
-
-    <!--========== MIXITUP FILTER ==========-->
+    <!--========== CONTACT FORM SCRIPT ==========-->
     <script>
         const scriptURL = 'https://script.google.com/macros/s/AKfycbxG_SpOJLo8ehR70n6RvrOkE4hs9MxVFBNoJf_l_4eyXCqTHna1zcvpd2dICsCsBPnn/exec';
         const form = document.forms['google-sheet'];
@@ -814,24 +969,23 @@
         form.addEventListener('submit', e => {
             e.preventDefault();
             fetch(scriptURL, { method: 'POST', body: new FormData(form) })
-                .then(response => {
-                    alert("Thanks for Contacting us..! We Will Contact You Soon...");
-                    form.reset(); // Clear the form after submission
+                .then(() => {
+                    alert("Thanks for contacting me! I'll get back to you soon.");
+                    form.reset();
                 })
                 .catch(error => console.error('Error!', error.message));
         });
-
     </script>
+
+    <!--========== MIXITUP FILTER ==========-->
     <script src="assets/js/mixitup.min.js"></script>
     <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
-    <title> Priyansh </title>
 
     <!--========== SWIPER JS ==========-->
     <script src="assets/js/swiper-bundle.min.js"></script>
 
     <!--========== MAIN JS ==========-->
     <script src="assets/js/main.js"></script>
-
 </body>
 
 </html>

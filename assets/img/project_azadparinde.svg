@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f8fd"/>
+      <stop offset="55%" stop-color="#dbe9f8"/>
+      <stop offset="100%" stop-color="#a8c6e8"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#e9f2fc" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6298ce"/>
+      <stop offset="100%" stop-color="#35589b"/>
+    </linearGradient>
+    <linearGradient id="bird" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4e88d6"/>
+      <stop offset="100%" stop-color="#2c4e8c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#2b4c7e" flood-opacity="0.16"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2b4c7e" flood-opacity="0.12"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#476cb5" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <!-- Ambient glowing orbs -->
+  <circle cx="240" cy="180" r="140" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="1050" cy="540" r="180" fill="#6298ce" fill-opacity="0.18"/>
+
+  <!-- Background floating blog card -->
+  <g filter="url(#softShadow)" transform="translate(220,165) rotate(-5)">
+    <rect width="330" height="240" rx="22" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <rect x="26" y="26" width="278" height="106" rx="14" fill="#cde0f5"/>
+    <circle cx="78" cy="70" r="18" fill="#ffffff" fill-opacity="0.85"/>
+    <path d="M 42 124 L 118 76 L 172 110 L 230 68 L 292 124 Z" fill="#89b2de"/>
+    <rect x="26" y="152" width="190" height="16" rx="8" fill="#5e87bf"/>
+    <rect x="26" y="180" width="260" height="10" rx="5" fill="#aac3e0"/>
+    <rect x="26" y="200" width="220" height="10" rx="5" fill="#c2d5eb"/>
+  </g>
+
+  <!-- Main central floating article card -->
+  <g filter="url(#shadow)" transform="translate(410,120)">
+    <rect width="460" height="440" rx="28" fill="url(#card)" stroke="#ffffff" stroke-width="2.5"/>
+    <!-- Window dots -->
+    <circle cx="34" cy="30" r="6" fill="#9fb9db"/>
+    <circle cx="56" cy="30" r="6" fill="#b8cde6"/>
+    <circle cx="78" cy="30" r="6" fill="#d0e0f2"/>
+    <!-- Hero visual banner inside card -->
+    <rect x="30" y="56" width="400" height="164" rx="18" fill="url(#accent)"/>
+    <!-- Stylized flying paper bird (freedom / Azad Parinde) -->
+    <g transform="translate(135,88)">
+      <path d="M 20 76 L 96 48 L 172 12 L 138 78 Z" fill="#ffffff" fill-opacity="0.96"/>
+      <path d="M 96 48 L 122 102 L 138 78 Z" fill="#d3e5f5"/>
+      <path d="M 20 76 L 96 48 L 80 86 Z" fill="#e5f0fb"/>
+      <path d="M 100 44 L 60 2 L 146 32 Z" fill="#ffffff" fill-opacity="0.88"/>
+      <!-- Soft flight trail -->
+      <path d="M -90 88 C -48 92 -18 82 14 77" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
+    </g>
+    <!-- Abstract article lines -->
+    <rect x="36" y="246" width="230" height="20" rx="10" fill="#2c4e8c"/>
+    <rect x="36" y="284" width="384" height="12" rx="6" fill="#9ab5d8"/>
+    <rect x="36" y="308" width="360" height="12" rx="6" fill="#aec6e3"/>
+    <rect x="36" y="332" width="320" height="12" rx="6" fill="#c2d5eb"/>
+    <!-- Tag pills -->
+    <rect x="36" y="372" width="84" height="28" rx="14" fill="#d8e7f8"/>
+    <rect x="132" y="372" width="96" height="28" rx="14" fill="#e4effb"/>
+    <!-- Author badge -->
+    <circle cx="398" cy="386" r="22" fill="url(#accent)"/>
+    <circle cx="398" cy="380" r="7" fill="#ffffff"/>
+    <path d="M 384 399 C 387 390 409 390 412 399" fill="#ffffff"/>
+  </g>
+
+  <!-- Floating Edit/Quill Card (right) -->
+  <g filter="url(#softShadow)" transform="translate(910,185) rotate(6)">
+    <rect width="142" height="142" rx="26" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <g transform="translate(36,36)">
+      <path d="M 10 60 L 22 60 L 66 16 L 54 4 L 10 48 Z" fill="url(#accent)"/>
+      <path d="M 54 4 L 66 16 L 72 10 L 60 -2 Z" fill="#89b2de"/>
+      <rect x="8" y="64" width="58" height="6" rx="3" fill="#9ab5d8"/>
+    </g>
+  </g>
+
+  <!-- Floating Auth Shield Badge (bottom left) -->
+  <g filter="url(#softShadow)" transform="translate(275,445)">
+    <rect width="110" height="110" rx="24" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <path d="M 55 24 L 82 35 L 82 56 C 82 72 70 84 55 90 C 40 84 28 72 28 56 L 28 35 Z" fill="url(#accent)"/>
+    <rect x="46" y="54" width="18" height="14" rx="3" fill="#ffffff"/>
+    <path d="M 49 54 V 49 A 6 6 0 0 1 61 49 V 54" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating Likes / Comments Pill -->
+  <g filter="url(#softShadow)" transform="translate(880,455)">
+    <rect width="168" height="64" rx="32" fill="url(#card)" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="34" cy="32" r="18" fill="#fce4e8"/>
+    <path d="M 34 40 C 34 40 23 33 23 27 C 23 23 26 21 29 21 C 31 21 33 22 34 24 C 35 22 37 21 39 21 C 42 21 45 23 45 27 C 45 33 34 40 34 40 Z" fill="#ef6b82"/>
+    <rect x="66" y="25" width="76" height="14" rx="7" fill="#9ab5d8"/>
+  </g>
+</svg>

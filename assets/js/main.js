@@ -1,26 +1,64 @@
+/*=============== PORTFOLIO CONFIG ===============*/
+const PORTFOLIO_CONFIG = {
+    // Update this single URL whenever you want to change where all Resume buttons point.
+    // Using a Google Drive folder link keeps your portfolio automatically in sync
+    // whenever you upload or replace your resume PDF inside that folder.
+    resumeUrl: 'https://drive.google.com/drive/folders/1FccEjbNf_xjcAntE-fnyRbZNDmqkwO38?usp=sharing'
+};
+
+/* Apply dynamic resume URL to all elements marked with data-resume-link */
+document.querySelectorAll('[data-resume-link]').forEach((link) => {
+    link.href = PORTFOLIO_CONFIG.resumeUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+});
+
 /*=============== SHOW SIDEBAR ===============*/
 const navMenu = document.getElementById('sidebar'),
- navToggle = document.getElementById('nav__toggle'),
- navClose =  document.getElementById('nav__close')
+    navToggle = document.getElementById('nav__toggle'),
+    navClose = document.getElementById('nav__close');
 
-/*===== SIDEBAR SHOW =====*/
-/* Validate If Constant Exists */
-if(navToggle) {
-    navToggle.addEventListener("click",() => {
-        navMenu.classList.add('show-sidebar')
-    })
+if (navToggle && navMenu) {
+    navToggle.addEventListener('click', () => {
+        navMenu.classList.add('show-sidebar');
+    });
 }
 
-/*===== SIDEBAR HIDDEN =====*/
-/* Validate If Constant Exists */
-if(navClose) {
-    navClose.addEventListener("click",() => {
-        navMenu.classList.remove('show-sidebar')
-    })
+if (navClose && navMenu) {
+    navClose.addEventListener('click', () => {
+        navMenu.classList.remove('show-sidebar');
+    });
 }
+
+/* Close mobile sidebar after clicking any nav link */
+document.querySelectorAll('.nav_link').forEach((link) => {
+    link.addEventListener('click', () => {
+        if (navMenu) {
+            navMenu.classList.remove('show-sidebar');
+        }
+    });
+});
 
 /*=============== SKILLS TABS ===============*/
+const tabs = document.querySelectorAll('[data-target]'),
+    tabContent = document.querySelectorAll('[data-content]');
 
+tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+        const target = document.querySelector(tab.dataset.target);
+        if (!target) return;
+
+        tabContent.forEach((content) => {
+            content.classList.remove('skills__active');
+        });
+        target.classList.add('skills__active');
+
+        tabs.forEach((t) => {
+            t.classList.remove('skills__active');
+        });
+        tab.classList.add('skills__active');
+    });
+});
 
 /*=============== MIXITUP FILTER PORTFOLIO ===============*/
 let mixerPortfolio = mixitup('.work__container', {
@@ -33,97 +71,119 @@ let mixerPortfolio = mixitup('.work__container', {
 });
 
 /*===== Link Active Work =====*/
-const linkWork = document.querySelectorAll('.work__item')
+const linkWork = document.querySelectorAll('.work__item');
 
-function activeWork(){
-    linkWork.forEach(l=> l.classList.remove('active__work'))
-    this.classList.add('active__work')
+function activeWork() {
+    linkWork.forEach((l) => l.classList.remove('active__work'));
+    this.classList.add('active__work');
 }
-linkWork.forEach(l=> l.addEventListener("click", activeWork))
-
+linkWork.forEach((l) => l.addEventListener('click', activeWork));
 
 /*===== Work Popup =====*/
+const popup = document.querySelector('.portfolio__popup');
+const popupClose = document.querySelector('.portfolio__popup-close');
 
-document.addEventListener("click", (e) => {
-    if(e.target.classList.contains("Work__button")){
-        togglePortfolioPopup();
-        portfolioItemDetails(e.target.parentElement)
+document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.Work__button');
+    if (btn) {
+        const card = btn.closest('.work__card');
+        if (card) {
+            portfolioItemDetails(card);
+            togglePortfolioPopup();
+        }
     }
-})
-function togglePortfolioPopup(){
-    document.querySelector(".portfolio__popup").classList.toggle("open");
+});
+
+function togglePortfolioPopup() {
+    if (popup) {
+        popup.classList.toggle('open');
+    }
 }
 
-document.querySelector(".portfolio__popup-close").addEventListener("click",togglePortfolioPopup)
-
-function portfolioItemDetails(portfolioItem){
-    document.querySelector(".pp__thumbnail img").src = portfolioItem.querySelector(".work__img").src;
-    document.querySelector(".portfolio__popup-subtitle span").innerHTML = portfolioItem.querySelector(".work__title").innerHTML;
-    document.querySelector(".portfolio__popup-body ").innerHTML = portfolioItem.querySelector(".portfolio__item-details").innerHTML;
+if (popupClose) {
+    popupClose.addEventListener('click', togglePortfolioPopup);
 }
-/*=============== SERVICES MODAL ===============*/
 
+if (popup) {
+    popup.addEventListener('click', (e) => {
+        if (e.target === popup) {
+            togglePortfolioPopup();
+        }
+    });
+}
 
-/*=============== SWIPER TESTIMONIAL ===============*/
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && popup && popup.classList.contains('open')) {
+        togglePortfolioPopup();
+    }
+});
 
+function portfolioItemDetails(portfolioItem) {
+    document.querySelector('.pp__thumbnail img').src = portfolioItem.querySelector('.work__img').src;
+    document.querySelector('.pp__thumbnail img').alt = portfolioItem.querySelector('.work__title').textContent;
+    document.querySelector('.portfolio__popup-subtitle span').textContent = portfolioItem.querySelector('.work__title').textContent;
+    document.querySelector('.portfolio__popup-body').innerHTML = portfolioItem.querySelector('.portfolio__item-details').innerHTML;
+}
 
 /*=============== INPUT ANIMATION ===============*/
-const inputs = document.querySelectorAll(".input");
+const inputs = document.querySelectorAll('.input');
 
-function focusFunc(){
+function focusFunc() {
     let parent = this.parentNode;
-    parent.classList.add("focus");
-
-
+    parent.classList.add('focus');
 }
 
-function blurFunc(){
+function blurFunc() {
     let parent = this.parentNode;
-    if(this.value == ""){
-        parent.classList.remove("focus");
+    if (this.value === '') {
+        parent.classList.remove('focus');
     }
 }
-inputs.forEach((input) =>{
-   input.addEventListener("focus", focusFunc);
-   input.addEventListener("blur", blurFunc);
-}
-)
+
+inputs.forEach((input) => {
+    input.addEventListener('focus', focusFunc);
+    input.addEventListener('blur', blurFunc);
+});
 
 /*=============== SCROLL SECTIONS ACTIVE LINK ===============*/
-const sections = document.querySelectorAll("section[id]");
+const sections = document.querySelectorAll('section[id]');
 
-window.addEventListener("scroll",navHighlighter);
+window.addEventListener('scroll', navHighlighter);
 
-function navHighlighter(){
+function navHighlighter() {
     let scrollY = window.pageYOffset;
-    sections.forEach(current=>{
+    sections.forEach((current) => {
         const sectionHeight = current.offsetHeight;
-        const sectionTop = current.offsetTop - 50,
-        sectionId = current.getAttribute("id");
+        const sectionTop = current.offsetTop - 80;
+        const sectionId = current.getAttribute('id');
+        const navLink = document.querySelector(`.nav__menu a[href*="${sectionId}"]`);
 
-        if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
-            document.querySelector('.nav__menu a[href*=' + sectionId +']').classList.add("active-link")
-        }
-        else{
-            document.querySelector('.nav__menu a[href*=' + sectionId +']').classList.remove("active-link")
-        }
+        if (!navLink) return;
 
-    })
+        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+            navLink.classList.add('active-link');
+        } else {
+            navLink.classList.remove('active-link');
+        }
+    });
 }
 
-/*=============== SHOW SCROLL UP ===============*/
+/*=============== COPY PHONE NUMBER ===============*/
+const copyContent = async () => {
+    const numberEl = document.getElementById('number');
+    const feedbackEl = document.getElementById('copy-feedback');
+    if (!numberEl) return;
 
-
-
-
-  let text = document.getElementById('number').innerHTML;
-  const copyContent = async () => {
     try {
-      await navigator.clipboard.writeText(text);
-      console.log('Content copied to clipboard');
+        await navigator.clipboard.writeText(numberEl.textContent.trim());
+        if (feedbackEl) {
+            const original = feedbackEl.textContent;
+            feedbackEl.textContent = 'Copied!';
+            setTimeout(() => {
+                feedbackEl.textContent = original;
+            }, 1800);
+        }
     } catch (err) {
-      console.error('Failed to copy: ', err);
+        console.error('Failed to copy: ', err);
     }
-  }
-
-
+};
