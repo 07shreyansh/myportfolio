@@ -13,29 +13,46 @@ document.querySelectorAll('[data-resume-link]').forEach((link) => {
     link.rel = 'noopener noreferrer';
 });
 
-/*=============== SHOW SIDEBAR ===============*/
+/*=============== SHOW / HIDE SIDEBAR ===============*/
 const navMenu = document.getElementById('sidebar'),
     navToggle = document.getElementById('nav__toggle'),
-    navClose = document.getElementById('nav__close');
+    navClose = document.getElementById('nav__close'),
+    navBackdrop = document.getElementById('sidebar-backdrop');
+
+function setSidebarOpen(isOpen) {
+    if (!navMenu) return;
+    navMenu.classList.toggle('show-sidebar', isOpen);
+    if (navBackdrop) {
+        navBackdrop.classList.toggle('show-backdrop', isOpen);
+    }
+    if (navToggle) {
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+    }
+}
 
 if (navToggle && navMenu) {
-    navToggle.addEventListener('click', () => {
-        navMenu.classList.add('show-sidebar');
+    navToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = navMenu.classList.contains('show-sidebar');
+        setSidebarOpen(!isOpen);
     });
 }
 
-if (navClose && navMenu) {
-    navClose.addEventListener('click', () => {
-        navMenu.classList.remove('show-sidebar');
+if (navClose) {
+    navClose.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setSidebarOpen(false);
     });
+}
+
+if (navBackdrop) {
+    navBackdrop.addEventListener('click', () => setSidebarOpen(false));
 }
 
 /* Close mobile sidebar after clicking any nav link */
 document.querySelectorAll('.nav_link').forEach((link) => {
     link.addEventListener('click', () => {
-        if (navMenu) {
-            navMenu.classList.remove('show-sidebar');
-        }
+        setSidebarOpen(false);
     });
 });
 
@@ -60,24 +77,84 @@ tabs.forEach((tab) => {
     });
 });
 
-/*=============== MIXITUP FILTER PORTFOLIO ===============*/
-let mixerPortfolio = mixitup('.work__container', {
-    selectors: {
-        target: '.work__card'
-    },
-    animation: {
-        duration: 400
-    }
-});
+/*=============== SMOOTH PROJECT FILTER (REPLACES MIXITUP) ===============*/
+const filterButtons = document.querySelectorAll('.work__item');
+const workCards = Array.from(document.querySelectorAll('.work__card'));
+let filterTimer = null;
+let filterToken = 0;
 
-/*===== Link Active Work =====*/
-const linkWork = document.querySelectorAll('.work__item');
-
-function activeWork() {
-    linkWork.forEach((l) => l.classList.remove('active__work'));
-    this.classList.add('active__work');
+function matchesFilter(card, filter) {
+    if (!filter || filter === 'all') return true;
+    const className = filter.startsWith('.') ? filter.slice(1) : filter;
+    return card.classList.contains(className);
 }
-linkWork.forEach((l) => l.addEventListener('click', activeWork));
+
+function applyProjectFilter(filter) {
+    const token = ++filterToken;
+    if (filterTimer) {
+        clearTimeout(filterTimer);
+        filterTimer = null;
+    }
+
+    // Step 1: Smoothly fade out currently visible cards
+    workCards.forEach((card) => {
+        card.classList.add('is-filtering-out');
+        card.classList.remove('is-filtering-in');
+    });
+
+    // Step 2: After fade-out completes, swap visible set and fade in smoothly
+    filterTimer = setTimeout(() => {
+        if (token !== filterToken) return;
+
+        let visibleIndex = 0;
+        workCards.forEach((card) => {
+            const shouldShow = matchesFilter(card, filter);
+            card.classList.remove('is-filtering-in');
+
+            if (shouldShow) {
+                card.classList.remove('is-hidden');
+                card.classList.add('is-filtering-out');
+                card.style.transitionDelay = `${Math.min(visibleIndex * 35, 240)}ms`;
+                visibleIndex += 1;
+            } else {
+                card.classList.add('is-hidden');
+                card.classList.remove('is-filtering-out');
+                card.style.transitionDelay = '0ms';
+            }
+        });
+
+        // Force reflow so cards animate smoothly from fade-out state into view
+        void document.querySelector('.work__container')?.offsetHeight;
+
+        requestAnimationFrame(() => {
+            if (token !== filterToken) return;
+            workCards.forEach((card) => {
+                if (!card.classList.contains('is-hidden')) {
+                    card.classList.remove('is-filtering-out');
+                    card.classList.add('is-filtering-in');
+                }
+            });
+
+            // Clean up inline transition delays after animation finishes
+            setTimeout(() => {
+                if (token !== filterToken) return;
+                workCards.forEach((card) => {
+                    card.style.transitionDelay = '0ms';
+                    card.classList.remove('is-filtering-in');
+                });
+            }, 600);
+        });
+    }, 180);
+}
+
+filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter') || 'all';
+        filterButtons.forEach((b) => b.classList.remove('active__work'));
+        btn.classList.add('active__work');
+        applyProjectFilter(filter);
+    });
+});
 
 /*===== Work Popup =====*/
 const popup = document.querySelector('.portfolio__popup');
@@ -89,32 +166,38 @@ document.addEventListener('click', (e) => {
         const card = btn.closest('.work__card');
         if (card) {
             portfolioItemDetails(card);
-            togglePortfolioPopup();
+            togglePortfolioPopup(true);
         }
     }
 });
 
-function togglePortfolioPopup() {
-    if (popup) {
+function togglePortfolioPopup(forceState) {
+    if (!popup) return;
+    if (typeof forceState === 'boolean') {
+        popup.classList.toggle('open', forceState);
+    } else {
         popup.classList.toggle('open');
     }
 }
 
 if (popupClose) {
-    popupClose.addEventListener('click', togglePortfolioPopup);
+    popupClose.addEventListener('click', () => togglePortfolioPopup(false));
 }
 
 if (popup) {
     popup.addEventListener('click', (e) => {
         if (e.target === popup) {
-            togglePortfolioPopup();
+            togglePortfolioPopup(false);
         }
     });
 }
 
 document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && popup && popup.classList.contains('open')) {
-        togglePortfolioPopup();
+    if (e.key === 'Escape') {
+        if (popup && popup.classList.contains('open')) {
+            togglePortfolioPopup(false);
+        }
+        setSidebarOpen(false);
     }
 });
 
@@ -146,25 +229,32 @@ inputs.forEach((input) => {
 });
 
 /*=============== SCROLL SECTIONS ACTIVE LINK ===============*/
-const sections = document.querySelectorAll('section[id]');
+const sections = Array.from(document.querySelectorAll('section[id]'));
+const navLinks = Array.from(document.querySelectorAll('.nav__menu a.nav_link'));
 
-window.addEventListener('scroll', navHighlighter);
+window.addEventListener('scroll', navHighlighter, { passive: true });
+window.addEventListener('load', navHighlighter);
 
 function navHighlighter() {
-    let scrollY = window.pageYOffset;
-    sections.forEach((current) => {
-        const sectionHeight = current.offsetHeight;
-        const sectionTop = current.offsetTop - 80;
-        const sectionId = current.getAttribute('id');
-        const navLink = document.querySelector(`.nav__menu a[href*="${sectionId}"]`);
+    const scrollY = window.scrollY || window.pageYOffset;
+    const atBottom = window.innerHeight + scrollY >= document.documentElement.scrollHeight - 40;
+    let currentId = sections[0]?.id || '';
 
-        if (!navLink) return;
+    if (atBottom && sections.length > 0) {
+        currentId = sections[sections.length - 1].id;
+    } else {
+        sections.forEach((section) => {
+            const top = section.offsetTop - 140;
+            const height = section.offsetHeight;
+            if (scrollY >= top && scrollY < top + height) {
+                currentId = section.id;
+            }
+        });
+    }
 
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            navLink.classList.add('active-link');
-        } else {
-            navLink.classList.remove('active-link');
-        }
+    navLinks.forEach((link) => {
+        const href = link.getAttribute('href') || '';
+        link.classList.toggle('active-link', href === `#${currentId}`);
     });
 }
 

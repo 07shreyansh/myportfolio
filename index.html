@@ -16,16 +16,17 @@
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
 
     <!--========== MAIN CSS ==========-->
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
     <link rel="icon" href="assets/img/favicon.png">
     <title>Shriyansh Lohiya — Software Engineer</title>
 </head>
 
 <body>
     <!--========== SIDEBAR ==========-->
-    <div class="nav__toggle" id="nav__toggle">
+    <button type="button" class="nav__toggle" id="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
         <i class='bx bx-menu'></i>
-    </div>
+    </button>
+    <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
 
     <aside class="sidebar" id="sidebar">
         <nav class="nav">
@@ -61,9 +62,9 @@
                 </div>
             </div>
 
-            <div class="nav__close" id="nav__close">
+            <button type="button" class="nav__close" id="nav__close" aria-label="Close menu">
                 <i class='bx bx-x'></i>
-            </div>
+            </button>
 
             <div class="btn__share">
                 <a href="https://github.com/07shreyansh" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -830,7 +831,7 @@
                         <p class="details__discription">Responsive portfolio showcasing my Qualcomm experience, education, technical skills, coding profiles, dynamic resume link, and full project catalog.</p>
                         <ul class="details__info">
                             <li>Updated - <span>2026</span></li>
-                            <li>Technologies - <span>HTML5, CSS3, JavaScript, MixItUp, GitHub Pages</span></li>
+                            <li>Technologies - <span>HTML5, CSS3, JavaScript, GitHub Pages</span></li>
                             <li>Role - <span>Frontend Design &amp; Development</span></li>
                             <li>Repository - <span><a href="https://github.com/07shreyansh/myportfolio" target="_blank" rel="noopener noreferrer">GitHub</a></span></li>
                             <li>View - <span><a href="#home">Home</a></span></li>
@@ -977,15 +978,14 @@
         });
     </script>
 
-    <!--========== MIXITUP FILTER ==========-->
-    <script src="assets/js/mixitup.min.js"></script>
+    <!--========== BOXICONS JS ==========-->
     <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
 
     <!--========== SWIPER JS ==========-->
     <script src="assets/js/swiper-bundle.min.js"></script>
 
     <!--========== MAIN JS ==========-->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js?v=3"></script>
 </body>
 
 </html>
